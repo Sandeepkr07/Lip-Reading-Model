@@ -1,0 +1,57 @@
+# Dataset files
+data/
+data.zip
+
+# Model files
+models/
+checkpoints/
+checkpoints.zip
+*.h5
+*.weights.h5
+*.keras
+
+# Generated files
+*.gif
+*.mp4
+*.avi
+*.mpg
+lip_animation.gif
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# TensorFlow
+*.pb
+saved_model/
+models - checkpoint 50.zip
+models - checkpoint 96.zip
+Lip_net Model Code/common/predictors/shape_predictor_68_face_landmarks.dat

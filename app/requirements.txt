@@ -1,0 +1,6 @@
+streamlit==1.52.2
+tensorflow==2.10.1
+opencv-python==4.6.0.66
+imageio==2.23.0
+numpy==1.23.5
+matplotlib==3.10.8
